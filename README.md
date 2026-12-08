@@ -1,7 +1,5 @@
 # SOC-Analyst-Simulation
 
-#### Tools: Splunk and Elastic 
-
 ## Overview
 This project is going to be walkthrough guides for TryHackMe scenarios. I will be showcasing how I investigate and analyze security events. This will also be including how I do write ups for escalating any identified malicious behavior.
 
