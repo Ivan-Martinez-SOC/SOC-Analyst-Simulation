@@ -5,7 +5,7 @@ This project is going to be walkthrough guides for TryHackMe scenarios. I will b
 
 | Scenarios |
 | ---- |
-| Phishing Unfolding |
+| [Phishing Unfolding](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Phishing-Unfolding.txt) |
 | Repossessed |
 | Persistence: T1543 |
 | Credential Access: T1003 |
