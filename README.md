@@ -6,10 +6,10 @@ This project is going to be walkthrough guides for TryHackMe scenarios. I will b
 | Scenarios |
 | ---- |
 | [Phishing Unfolding](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Phishing-Unfolding.txt) |
-| Repossessed |
-| Persistence: T1543 |
-| Credential Access: T1003 |
-| Black Cat |
-| Open Door | 
-| Discovery: T1033 |
-| Privilege Escalation: T1548 |
+| [Repossessed](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Repossessed.txt) |
+| [Persistence: T1543](github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Persistence-T1543.txt) |
+| [Credential Access: T1003](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Discovery-T1033.txt) |
+| [Black Cat](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Black-Cat.txt) |
+| [Open Door](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Open-Door.txt) | 
+| [Discovery: T1033](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Discovery-T1033.txt) |
+| [Privilege Escalation: T1548](https://github.com/Ivan-Martinez-SOC/SOC-Analyst-Simulation/blob/main/Privilege-Escalation-T1548.txt) |
