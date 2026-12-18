@@ -1,7 +1,8 @@
 # SOC Analyst Simulation
 
+In this project, I will be providing walkthrough guides for TryHackMe SOC simulations and present my thought process on how I conduct alert triaging. 
+
 ## Overview
-This project is going to be walkthrough guides for TryHackMe scenarios. I will be showcasing how I investigate and analyze security events. This will also be including how I do write ups for escalating any identified malicious behavior.
 
 | Scenarios | Completion |
 | ---- | ---- |
